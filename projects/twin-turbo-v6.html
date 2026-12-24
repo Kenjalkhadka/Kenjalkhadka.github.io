@@ -9,151 +9,189 @@
     <title>Twin Turbo V6 | Kenjal Khadka</title>
 
     <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .v6-dashboard {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 30px 20px;
+        }
+
+        .v6-header {
+            margin-bottom: 45px;
+        }
+
+        .v6-header h1 {
+            font-size: clamp(2.3rem, 5vw, 3.8rem);
+            margin-bottom: 12px;
+        }
+
+        .v6-header p {
+            max-width: 700px;
+            line-height: 1.8;
+        }
+
+        .v6-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .v6-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 28px;
+            min-height: 175px;
+            border: 1px solid var(--border, #ddd);
+            border-radius: 16px;
+            text-decoration: none;
+            color: inherit;
+            background: var(--card, transparent);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .v6-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent, #777);
+        }
+
+        .v6-icon {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .v6-card h2 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        .v6-card p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            opacity: 0.75;
+            margin: 0;
+        }
+
+        .v6-footer {
+            margin-top: 45px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border, #ddd);
+        }
+
+        @media (max-width: 600px) {
+            .v6-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
     <main class="main-content" style="margin-left:0">
 
-        <a class="back-link" href="../index.html#projects">
-            ← Back to portfolio
-        </a>
+        <div class="v6-dashboard">
 
-        <section class="detail-hero">
+            <a class="back-link" href="../index.html#projects">
+                ← Back to portfolio
+            </a>
 
-            <p class="eyebrow">INDIVIDUAL DESIGN PROJECT</p>
+            <header class="v6-header">
 
-            <h1>Twin Turbo V6 Engine</h1>
-<p style="color:red; font-size:30px;">
-    TEST UPDATE 123
-</p>
-            <p>
-                Developing a multi-component engine assembly in Siemens NX,
-                with a focus on component geometry, dimensional relationships,
-                and assembly integration.
-            </p>
+                <p class="eyebrow">
+                    INDIVIDUAL MECHANICAL DESIGN PROJECT
+                </p>
 
-        </section>
-<article class="detail-content">
+                <h1>Twin Turbo V6 Engine</h1>
 
-    <h2>1. Introduction: Understanding the V6 Engine</h2>
+                <p>
+                    Explore the architecture, mechanical systems,
+                    and component development of a Twin Turbo V6
+                    engine modeled using Siemens NX.
+                </p>
 
-    <p>
-        A V6 engine is an internal combustion engine that contains
-        six cylinders arranged in two banks of three, forming a
-        V-shaped configuration. This layout provides a balance
-        between engine performance, compact packaging, and power
-        delivery.
-    </p>
+                <p>
+                    Select a system below to explore its components,
+                    CAD models, design details, and development.
+                </p>
 
-    <p>
-        V6 engines are commonly used in sports cars, luxury sedans,
-        SUVs, and pickup trucks. Their relatively compact design
-        makes them a practical option for vehicles that need strong
-        performance without the size of a larger V8 engine.
-    </p>
+            </header>
 
-    <h2>2. How Does a V6 Engine Work?</h2>
+            <section class="v6-grid">
 
-    <p>
-        A conventional four-stroke V6 gasoline engine operates
-        through four stages:
-    </p>
+                <a class="v6-card" href="twin-turbo-v6/introduction.html">
+                    <span class="v6-icon">📘</span>
+                    <h2>Introduction</h2>
+                    <p>Engine fundamentals, V6 architecture, and operating principles.</p>
+                </a>
 
-    <ul>
-        <li>
-            <strong>Intake:</strong> The intake valve opens, allowing
-            air and fuel into the cylinder.
-        </li>
+                <a class="v6-card" href="twin-turbo-v6/turbocharging.html">
+                    <span class="v6-icon">💨</span>
+                    <h2>Twin-Turbo Technology</h2>
+                    <p>Turbocharger operation, airflow, and engine performance.</p>
+                </a>
 
-        <li>
-            <strong>Compression:</strong> The piston moves upward,
-            compressing the air-fuel mixture.
-        </li>
+                <a class="v6-card" href="twin-turbo-v6/engine-structure.html">
+                    <span class="v6-icon">🧱</span>
+                    <h2>Engine Structure</h2>
+                    <p>Engine block, cylinder head, front cover, and oil pan.</p>
+                </a>
 
-        <li>
-            <strong>Power:</strong> The mixture ignites, forcing the
-            piston downward and producing mechanical power.
-        </li>
+                <a class="v6-card" href="twin-turbo-v6/piston-system.html">
+                    <span class="v6-icon">⚙️</span>
+                    <h2>Piston System</h2>
+                    <p>Pistons, piston pins, connecting rods, and related parts.</p>
+                </a>
 
-        <li>
-            <strong>Exhaust:</strong> The exhaust valve opens, allowing
-            combustion gases to leave the cylinder.
-        </li>
-    </ul>
+                <a class="v6-card" href="twin-turbo-v6/crankshaft.html">
+                    <span class="v6-icon">🔩</span>
+                    <h2>Crankshaft System</h2>
+                    <p>Crankshaft geometry and supporting bushings.</p>
+                </a>
 
-    <p>
-        This process produces reciprocating motion in the pistons.
-        The connecting rods transfer that motion to the crankshaft,
-        which converts it into rotational motion to drive the vehicle.
-    </p>
+                <a class="v6-card" href="twin-turbo-v6/valve-train.html">
+                    <span class="v6-icon">🔧</span>
+                    <h2>Valve Train</h2>
+                    <p>Camshaft, valves, rocker arms, and related components.</p>
+                </a>
 
-    <h2>3. Understanding Twin-Turbo Technology</h2>
+                <a class="v6-card" href="twin-turbo-v6/intake-system.html">
+                    <span class="v6-icon">🌬️</span>
+                    <h2>Intake System</h2>
+                    <p>Intake manifold and engine air filter.</p>
+                </a>
 
-    <p>
-        A twin-turbocharged engine uses two turbochargers to increase
-        the amount of air entering the engine. Each turbocharger uses
-        energy from exhaust gases to spin a turbine connected to a
-        compressor.
-    </p>
+                <a class="v6-card" href="twin-turbo-v6/exhaust-system.html">
+                    <span class="v6-icon">🔥</span>
+                    <h2>Exhaust System</h2>
+                    <p>Exhaust manifold and exhaust-side components.</p>
+                </a>
 
-    <p>
-        The compressor increases the pressure of the incoming air,
-        allowing more oxygen to enter the cylinders. With the
-        appropriate fuel delivery and engine calibration, this allows
-        the engine to produce more power from a relatively compact
-        displacement.
-    </p>
+                <a class="v6-card" href="twin-turbo-v6/assembly.html">
+                    <span class="v6-icon">🧩</span>
+                    <h2>CAD Assembly</h2>
+                    <p>Component positioning, integration, and assembly development.</p>
+                </a>
 
-    <p>
-        Depending on the engine design, the two turbochargers may
-        operate in parallel or use a sequential arrangement.
-    </p>
+                <a class="v6-card" href="twin-turbo-v6/gallery.html">
+                    <span class="v6-icon">🖼️</span>
+                    <h2>CAD Gallery</h2>
+                    <p>Explore Siemens NX screenshots, renders, and project visuals.</p>
+                </a>
 
-    <h2>4. Applications in Modern Vehicles</h2>
+            </section>
 
-    <p>
-        V6 engines remain relevant in modern automotive engineering.
-        Manufacturers use them in performance cars, luxury vehicles,
-        SUVs, and trucks where a combination of power, torque, and
-        packaging efficiency is important.
-    </p>
+            <footer class="v6-footer">
+                <p>
+                    CAD Development · Siemens NX · Mechanical Design
+                </p>
+            </footer>
 
-    <p>
-        Modern turbocharged V6 engines demonstrate how manufacturers
-        continue to develop internal combustion technology through
-        improved turbocharging, fuel injection, and engine management.
-        Hybridization and electrification are also changing how these
-        engines are used in newer vehicles.
-    </p>
+        </div>
 
-    <h2>5. Project Objective</h2>
+    </main>
 
-    <p>
-        The objective of this individual design project is to develop
-        a multi-component V6 engine model using Siemens NX. The project
-        focuses on understanding engine architecture, modeling
-        individual mechanical components, and exploring how these
-        components integrate into a larger engine assembly.
-    </p>
+</body>
+</html>
 
-    <h2>6. Tools & Skills</h2>
-
-    <p>
-        Siemens NX · 3D Modeling · Mechanical Design ·
-        Assembly Design · CAD Development
-    </p>
-
-    <h2>7. Current Project Status</h2>
-
-    <p>
-        Individual engine components have been modeled, including
-        parts of the engine structure, piston system, crankshaft,
-        valve train, intake, and exhaust systems. Assembly development
-        and portfolio documentation are ongoing.
-    </p>
-
-</article>
-
-
-  
-
-           
