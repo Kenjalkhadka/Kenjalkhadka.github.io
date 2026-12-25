@@ -16,7 +16,7 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #101820;
+            background: #081321;
             color: #f1f5f9;
             line-height: 1.7;
         }
@@ -24,75 +24,105 @@
         .container {
             max-width: 1100px;
             margin: auto;
-            padding: 40px 25px;
+            padding: 45px 25px;
+        }
+
+        .back-link {
+            color: #60a5fa;
+            text-decoration: none;
+            font-size: 15px;
         }
 
         header {
-            margin-bottom: 45px;
+            margin: 30px 0 40px;
         }
 
-        header a {
-            color: #60a5fa;
-            text-decoration: none;
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 12px;
         }
 
-        h1 {
-            font-size: 2.5rem;
-            margin: 25px 0 10px;
+        header p {
+            color: #aebbc9;
+            max-width: 800px;
         }
 
-        .intro {
-            color: #cbd5e1;
-            max-width: 850px;
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
         }
 
         .component-card {
-            background: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 14px;
-            padding: 30px;
-            margin-bottom: 25px;
+            border: 1px solid #cbd5e1;
+            border-radius: 18px;
+            padding: 28px;
+            background: #0a1725;
+        }
+
+        .component-card:hover {
+            border-color: #60a5fa;
+            transform: translateY(-4px);
+            transition: 0.3s ease;
+        }
+
+        .component-number {
+            color: #60a5fa;
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
         }
 
         .component-card h2 {
-            color: #60a5fa;
+            font-size: 23px;
             margin-bottom: 15px;
-            font-size: 1.4rem;
         }
 
         .component-card p {
-            color: #cbd5e1;
+            color: #aebbc9;
             margin-bottom: 15px;
         }
 
         .function {
             border-left: 3px solid #60a5fa;
-            padding-left: 15px;
-            margin-top: 18px;
+            padding-left: 14px;
         }
 
-        .component-number {
+        .image-placeholder {
+            height: 210px;
+            border-radius: 10px;
+            background: #111f30;
+            border: 1px dashed #526579;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             color: #94a3b8;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            margin-bottom: 5px;
+            margin-bottom: 22px;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
         }
 
         footer {
+            text-align: center;
             margin-top: 50px;
-            padding-top: 20px;
+            padding-top: 25px;
             border-top: 1px solid #334155;
             color: #94a3b8;
-            text-align: center;
         }
 
         @media (max-width: 700px) {
-            h1 {
-                font-size: 2rem;
+            .component-grid {
+                grid-template-columns: 1fr;
             }
 
-            .component-card {
-                padding: 22px;
+            header h1 {
+                font-size: 29px;
             }
         }
     </style>
@@ -102,198 +132,132 @@
 
 <div class="container">
 
-    <header>
-        <a href="../../index.html">← Back to Portfolio</a>
+    <a href="../../index.html" class="back-link">
+        ← Back to Portfolio
+    </a>
 
+    <header>
         <h1>Engine Structure</h1>
 
-        <p class="intro">
-            This section explores the major components of the
-            Twin Turbo V6 engine, their functions, and how
-            they work together to produce mechanical power.
+        <p>
+            This section explores the main structural components
+            of the Twin Turbo V6 engine, including their design,
+            purpose, and role in supporting engine operation.
         </p>
     </header>
 
+    <div class="component-grid">
 
-    <!-- 01 CYLINDER BLOCK -->
-    <div class="component-card">
+        <!-- COMPONENT 01: ENGINE BLOCK -->
+        <div class="component-card">
 
-        <div class="component-number">COMPONENT 01</div>
-        <h2>Cylinder Block</h2>
+            <div class="component-number">COMPONENT 01</div>
 
-        <p>
-            The cylinder block is the main body of the engine.
-            It contains the cylinders where the pistons move
-            up and down during combustion. It also supports
-            several major engine components.
-        </p>
+            <div class="image-placeholder">
+                NX CAD Screenshot — Engine Block
+            </div>
 
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Provides structural support and houses the
-            cylinders where combustion takes place.
-        </p>
+            <h2>Engine Block</h2>
 
-    </div>
+            <p>
+                The engine block is the main structure of the
+                engine. It houses the cylinders where the
+                pistons move and supports important internal
+                components such as the crankshaft.
+            </p>
 
+            <p class="function">
+                <strong>Engineering Function:</strong>
+                Provides structural support, houses the
+                cylinders, and supports major engine assemblies.
+            </p>
 
-    <!-- 02 CYLINDER HEADS -->
-    <div class="component-card">
-
-        <div class="component-number">COMPONENT 02</div>
-        <h2>Cylinder Heads</h2>
-
-        <p>
-            The cylinder heads are mounted on top of the
-            cylinder block. They contain important components
-            such as intake and exhaust valves, which control
-            the flow of air into the cylinders and exhaust
-            gases out of them.
-        </p>
-
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Seal the top of the cylinders and provide space
-            for the valves and combustion chambers.
-        </p>
-
-    </div>
+        </div>
 
 
-    <!-- 03 PISTONS -->
-    <div class="component-card">
+        <!-- COMPONENT 02: CYLINDER HEAD -->
+        <div class="component-card">
 
-        <div class="component-number">COMPONENT 03</div>
-        <h2>Pistons</h2>
+            <div class="component-number">COMPONENT 02</div>
 
-        <p>
-            Pistons move up and down inside the cylinders.
-            During combustion, expanding gases push the
-            pistons downward, producing the force needed
-            to drive the engine.
-        </p>
+            <div class="image-placeholder">
+                NX CAD Screenshot — Cylinder Head
+            </div>
 
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Transfer the force generated by combustion
-            to the connecting rods.
-        </p>
+            <h2>Cylinder Head</h2>
 
-    </div>
+            <p>
+                The cylinder head is mounted on top of the
+                engine block. It contains the combustion
+                chambers and passages for intake air and
+                exhaust gases, along with components such
+                as the valves.
+            </p>
 
+            <p class="function">
+                <strong>Engineering Function:</strong>
+                Seals the top of the cylinders and helps
+                control the flow of air and exhaust gases.
+            </p>
 
-    <!-- 04 CONNECTING RODS -->
-    <div class="component-card">
-
-        <div class="component-number">COMPONENT 04</div>
-        <h2>Connecting Rods</h2>
-
-        <p>
-            Connecting rods link the pistons to the crankshaft.
-            They transfer the force produced by the pistons
-            to the crankshaft while allowing the pistons'
-            up-and-down movement to drive its rotation.
-        </p>
-
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Transfer combustion forces from the pistons
-            to the crankshaft.
-        </p>
-
-    </div>
+        </div>
 
 
-    <!-- 05 CRANKSHAFT -->
-    <div class="component-card">
+        <!-- COMPONENT 03: FRONT COVER -->
+        <div class="component-card">
 
-        <div class="component-number">COMPONENT 05</div>
-        <h2>Crankshaft</h2>
+            <div class="component-number">COMPONENT 03</div>
 
-        <p>
-            The crankshaft converts the pistons' up-and-down
-            movement into rotational motion. This rotation
-            is transferred through the transmission to
-            help drive the vehicle.
-        </p>
+            <div class="image-placeholder">
+                NX CAD Screenshot — Front Cover
+            </div>
 
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Converts reciprocating motion into rotational
-            motion and transfers mechanical power.
-        </p>
+            <h2>Front Cover</h2>
 
-    </div>
+            <p>
+                The front cover is mounted at the front of
+                the engine. It encloses and protects the
+                timing components, helping keep them
+                properly covered and protected from
+                external contamination.
+            </p>
+
+            <p class="function">
+                <strong>Engineering Function:</strong>
+                Protects the timing mechanism and helps
+                seal the front of the engine.
+            </p>
+
+        </div>
 
 
-    <!-- 06 CAMSHAFTS AND VALVETRAIN -->
-    <div class="component-card">
+        <!-- COMPONENT 04: OIL PAN -->
+        <div class="component-card">
 
-        <div class="component-number">COMPONENT 06</div>
-        <h2>Camshafts and Valvetrain</h2>
+            <div class="component-number">COMPONENT 04</div>
 
-        <p>
-            The camshafts control when the intake and exhaust
-            valves open and close. The valvetrain includes
-            components that transfer camshaft movement to
-            the valves, allowing the engine to control the
-            flow of air and exhaust gases.
-        </p>
+            <div class="image-placeholder">
+                NX CAD Screenshot — Oil Pan
+            </div>
 
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Controls valve timing to regulate the intake
-            and exhaust processes.
-        </p>
+            <h2>Oil Pan</h2>
+
+            <p>
+                The oil pan is attached to the bottom of
+                the engine. It stores the engine oil that
+                circulates through the lubrication system
+                to reduce friction between moving parts.
+            </p>
+
+            <p class="function">
+                <strong>Engineering Function:</strong>
+                Stores engine oil and provides a reservoir
+                for the lubrication system.
+            </p>
+
+        </div>
 
     </div>
-
-
-    <!-- 07 INTAKE AND EXHAUST MANIFOLDS -->
-    <div class="component-card">
-
-        <div class="component-number">COMPONENT 07</div>
-        <h2>Intake and Exhaust Manifolds</h2>
-
-        <p>
-            The intake manifold distributes incoming air
-            to the engine's cylinders. The exhaust manifold
-            collects exhaust gases from the cylinders and
-            directs them toward the turbochargers.
-        </p>
-
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Manages airflow into the engine and directs
-            exhaust gases toward the turbocharger system.
-        </p>
-
-    </div>
-
-
-    <!-- 08 TURBOCHARGERS -->
-    <div class="component-card">
-
-        <div class="component-number">COMPONENT 08</div>
-        <h2>Twin Turbochargers</h2>
-
-        <p>
-            The two turbochargers use energy from exhaust
-            gases to drive their turbines. Each turbine
-            drives a compressor through a shared shaft.
-            The compressors draw in and pressurize fresh
-            air before it enters the engine.
-        </p>
-
-        <p class="function">
-            <strong>Engineering Function:</strong>
-            Increase the amount of air entering the
-            cylinders, allowing the engine to burn
-            more fuel and produce greater power.
-        </p>
-
-    </div>
-
 
     <footer>
         Twin Turbo V6 Engine | Mechanical Engineering Portfolio
@@ -303,5 +267,4 @@
 
 </body>
 </html>
-
 
