@@ -16,33 +16,32 @@
         body {
             font-family: Arial, sans-serif;
             background: #081321;
-            color: #f1f5f9;
-            line-height: 1.7;
+            color: #e5e7eb;
+            padding: 30px 20px;
         }
 
         .container {
             max-width: 1100px;
             margin: auto;
-            padding: 45px 25px;
         }
 
-        .back-link {
+        .back-link,
+        .next-link {
             color: #60a5fa;
             text-decoration: none;
+            font-weight: 600;
         }
 
-        header {
-            margin: 30px 0 40px;
+        h1 {
+            color: #ffffff;
+            margin-top: 30px;
+            margin-bottom: 15px;
         }
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 12px;
-        }
-
-        header p {
-            color: #aebbc9;
-            max-width: 800px;
+        .intro {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 30px;
         }
 
         .component-grid {
@@ -52,83 +51,60 @@
         }
 
         .component-card {
-            border: 1px solid #cbd5e1;
-            border-radius: 18px;
-            padding: 28px;
             background: #0a1725;
-        }
-
-        .component-card:hover {
-            border-color: #60a5fa;
-            transform: translateY(-4px);
-            transition: 0.3s ease;
-        }
-
-        .component-number {
-            color: #60a5fa;
-            font-size: 13px;
-            letter-spacing: 1px;
-            margin-bottom: 12px;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 22px;
         }
 
         .component-card h2 {
-            font-size: 23px;
+            color: #60a5fa;
             margin-bottom: 15px;
         }
 
         .component-card p {
-            color: #aebbc9;
+            color: #cbd5e1;
+            line-height: 1.6;
             margin-bottom: 15px;
         }
 
-        .function {
-            border-left: 3px solid #60a5fa;
-            padding-left: 14px;
-        }
-
-        .image-placeholder {
-            height: 210px;
-            border-radius: 10px;
-            background: #111f30;
-            border: 1px dashed #526579;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #94a3b8;
-            margin-bottom: 22px;
-            text-align: center;
-        }
         .component-img {
-    display: block;
-    width: 70%;
-    max-width: 700px;
-    height: auto;
-    margin: 15px auto;
-    border-radius: 8px;
-    object-fit: contain;
-}
-.component-navigation {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid #ddd;
-}
+            display: block;
+            width: 70%;
+            max-width: 700px;
+            height: auto;
+            margin: 15px auto;
+            border-radius: 8px;
+            object-fit: contain;
+        }
 
-.component-navigation a {
-    text-decoration: none;
-    font-weight: 600;
-}
+        .function {
+            background: #111f30;
+            padding: 12px;
+            border-left: 3px solid #60a5fa;
+            border-radius: 5px;
+            color: #dbeafe;
+            line-height: 1.6;
+        }
+
+        .component-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
 
         @media (max-width: 700px) {
             .component-grid {
                 grid-template-columns: 1fr;
             }
 
-            header h1 {
-                font-size: 29px;
+            .component-navigation {
+                flex-direction: column;
+                align-items: flex-start;
             }
         }
     </style>
@@ -138,123 +114,170 @@
 
 <div class="container">
 
-   <a href="../twin-turbo-v6.html" class="back-link">
-    ← Back to V6 Engine
-</a>
-    <header>
-        <h1>Engine Structure</h1>
-        <p>
-            This section explores the main structural components
-            of the Twin Turbo V6 engine, including their design,
-            purpose, and role in supporting engine operation.
-        </p>
-    </header>
+    <a href="../twin-turbo-v6.html" class="back-link">
+        ← Back to V6 Engine
+    </a>
+
+    <h1>Engine Structure</h1>
+
+    <p class="intro">
+        The engine structure consists of the main components that
+        form the engine body and support its internal mechanisms.
+        These components provide structural strength, protect
+        internal parts, and help maintain proper alignment during
+        engine operation.
+    </p>
 
     <div class="component-grid">
 
-        <!-- 01 ENGINE BLOCK -->
+        <!-- Engine Block -->
         <div class="component-card">
-           <div class="component-image">
-    <img
-        src="./engine-block.png"
-        alt="Twin Turbo V6 engine block CAD model"
-        class= "component-img"
-    >
-</div>
             <h2>Engine Block</h2>
-            <p>
-              The engine block forms the main structural body of the
-              engine. It houses the cylinders, guides piston movement,
-              and supports major components such as the crankshaft.
-            </p>
-            <p class="function">
-                <strong> Function:</strong>
-                Provides structural support, houses the
-                cylinders, and supports major engine assemblies.
-            </p>
-        </div>
 
-        <!-- 02 CYLINDER HEAD -->
-        <div class="component-card">
-           <div class="component-image">
-    <img
-        src="./cylinder-head.png"
-        alt="Twin Turbo V6 engine block CAD model"
-        class="component-img"
-    >
- 
-</div>
-            <h2>Cylinder Head</h2>
+            <img src="./images/engine-block.png"
+                 alt="CAD model of the V6 engine block"
+                 class="component-img">
+
             <p>
-               The cylinder head sits on top of the engine block.
-               It forms the combustion chambers and houses the
-               intake and exhaust valves and their passages.
+                The engine block is the main structural body of the
+                engine. It houses the cylinders and supports major
+                internal components such as the crankshaft and
+                piston assemblies.
             </p>
-            <p class="function">
+
+            <div class="function">
                 <strong>Function:</strong>
-                Seals the top of the cylinders and helps
-                control the flow of air and exhaust gases.
-            </p>   
+                Provides the main structure of the engine and supports
+                its internal moving components.
+            </div>
         </div>
 
-        <!-- 03 FRONT COVER -->
+        <!-- Cylinder Head -->
         <div class="component-card">
-           <div class="component-image">
-    <img
-        src="./front-cover.png"
-        alt="Twin Turbo V6 engine block CAD model"
-        class="component-img"
-    >
-</div>
+            <h2>Cylinder Head</h2>
 
+            <img src="./images/cylinder-head.png"
+                 alt="CAD model of the engine cylinder head"
+                 class="component-img">
+
+            <p>
+                The cylinder head is mounted on top of the engine
+                block. It contains the combustion chamber area and
+                supports components involved in controlling the
+                intake and exhaust flow.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Seals the top of the cylinders and supports the
+                combustion and gas exchange processes.
+            </div>
+        </div>
+
+        <!-- Front Cover -->
+        <div class="component-card">
             <h2>Front Cover</h2>
+
+            <img src="./images/front-cover.png"
+                 alt="CAD model of the engine front cover"
+                 class="component-img">
+
             <p>
-              The front cover protects the engine's timing components,
-              enclosing them to prevent exposure to external
-              contaminants and debris.
+                The front cover is mounted at the front of the engine.
+                It encloses and protects the timing components,
+                helping keep them properly covered and protected
+                from external contamination.
             </p>
-            <p class="function">
-                <strong> Function:</strong>
-                Protects the timing mechanism and helps
-                seal the front of the engine.
-            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Protects the timing mechanism and helps keep
+                contaminants away from internal components.
+            </div>
         </div>
 
-        <!-- 04 OIL PAN -->
+        <!-- Oil Pan -->
         <div class="component-card">
-            <div class="component-image">
-    <img
-        src="./oil-pan.png"
-        alt="Twin Turbo V6 engine block CAD model"
-        class="component-img"
-    >
-</div>
-
             <h2>Oil Pan</h2>
+
+            <img src="./images/oil-pan.png"
+                 alt="CAD model of the engine oil pan"
+                 class="component-img">
+
             <p>
-              The oil pan is mounted beneath the engine block.
-              It stores engine oil for circulation through the
-              lubrication system, reducing friction between
-              moving components.
+                The oil pan is attached to the bottom of the engine.
+                It stores the engine oil that circulates through the
+                lubrication system to reduce friction between
+                moving parts.
             </p>
-            <p class="function">
-                <strong> Function:</strong>
-                Stores engine oil and provides a reservoir
-                for the lubrication system.
-            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Stores and collects engine oil for the lubrication
+                system.
+            </div>
         </div>
 
-   <div class="component-navigation">
-    <a href="introduction.html" class="back-link">
-    ← Back to Introduction
-</a>
+        <!-- Engine Valve -->
+        <div class="component-card">
+            <h2>Engine Valve</h2>
 
-    <a href="piston-system.html" class="next-link">
-        Next: Piston System →
-    </a>
+            <img src="./images/engine-valve.png"
+                 alt="CAD model of an engine valve"
+                 class="component-img">
+
+            <p>
+                The engine valve controls the flow of gases into
+                and out of the combustion chamber. Intake valves
+                allow the air-fuel charge to enter, while exhaust
+                valves allow combustion gases to leave.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Opens and closes the intake and exhaust passages
+                to control gas exchange inside the engine.
+            </div>
+        </div>
+
+        <!-- Hex Screw -->
+        <div class="component-card">
+            <h2>Hex Screw</h2>
+
+            <img src="./images/hex-screw.png"
+                 alt="CAD model of an ISO 8676 hex screw"
+                 class="component-img">
+
+            <p>
+                The hex screw is a threaded fastener with a
+                hexagonal head. It can be tightened using a
+                suitable wrench or socket to secure compatible
+                engine components.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Provides a mechanical fastening connection
+                between assembled components.
+            </div>
+        </div>
+
+    </div>
+
+    <div class="component-navigation">
+
+        <a href="introduction.html" class="back-link">
+            ← Back to Introduction
+        </a>
+
+        <a href="piston-system.html" class="next-link">
+            Next: Piston System →
+        </a>
+
+    </div>
+
 </div>
 
+</body>
+</html>
 
-
-       
-    
