@@ -107,14 +107,20 @@
     border-radius: 8px;
     object-fit: contain;
 }
+.component-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
 
-        footer {
-            text-align: center;
-            margin-top: 50px;
-            padding-top: 25px;
-            border-top: 1px solid #334155;
-            color: #94a3b8;
-        }
+.component-navigation a {
+    text-decoration: none;
+    font-weight: 600;
+}
 
         @media (max-width: 700px) {
             .component-grid {
@@ -132,10 +138,9 @@
 
 <div class="container">
 
-    <a href="https://kenjalkhadka.github.io/" class="back-link">
-        ← Back to Portfolio
-    </a>
-
+   <a href="../twin-turbo-v6.html" class="back-link">
+    ← Back to V6 Engine
+</a>
     <header>
         <h1>Engine Structure</h1>
         <p>
@@ -239,17 +244,15 @@
             </p>
         </div>
 
-    </div>
+   <div class="component-navigation">
+    <a href="../twin-turbo-v6.html" class="back-link">
+        ← Back to V6 Engine
+    </a>
 
-    <footer>
-        Twin Turbo V6 Engine | Mechanical Engineering Portfolio
-    </footer>
-
+    <a href="piston-system.html" class="next-link">
+        Next: Piston System →
+    </a>
 </div>
-
-</body>
-</html>
-
 
 
 
