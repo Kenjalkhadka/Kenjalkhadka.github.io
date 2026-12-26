@@ -1,13 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAD Gallery | Twin Turbo V6</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081321;
+    color: #e2e8f0;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.back-link {
+    display: inline-block;
+    color: #60a5fa;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.intro {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #60a5fa;
+    margin: 35px 0 18px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 10px;
+}
+
+.cad-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.cad-card {
+    background: #0a1725;
+    border: 1px solid #26384d;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.cad-card h3 {
+    color: #f1f5f9;
+    margin-bottom: 12px;
+}
+
+.cad-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.cad-card img {
+    display: block;
+    width: 70%;
+    max-width: 700px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.download-link {
+    display: inline-block;
+    background: #1d4ed8;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.download-link:hover {
+    background: #2563eb;
+}
+
+.component-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+.component-navigation a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    .cad-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .component-navigation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<a href="../twin-turbo-v6.html" class="back-link">
+    ← Back to V6 Engine
+</a>
+
+<h1>Siemens NX CAD Gallery</h1>
+
+<p class="intro">
+    This gallery contains the individual components and assemblies
+    developed for the Twin Turbo V6 engine project using Siemens NX.
+    Each downloadable file is provided in the native NX Part (.prt) format.
+</p>
+
+
+<!-- ENGINE STRUCTURE -->
+<h2>1. Engine Structure</h2>
+
+<div class="cad-grid">
+
 <div class="cad-card">
-    <h2>Engine Block</h2>
-
-    <img src="./images/engine-block.png"
-         alt="Engine Block CAD Model">
-
-    <p>3D CAD model created using Siemens NX.</p>
-
-    <a href="./cad-files/engine-block.prt"
-       download>
-        Download NX Part (.prt)
-    </a>
+<h3>Engine Block</h3>
+<img src="./images/engine-block.png" alt="Engine Block CAD Model">
+<p>Main engine structure that houses the cylinders and supports major engine components.</p>
+<a class="download-link" href="./cad-files/Part_6Engine%20block.prt" download>Download NX Part (.prt)</a>
 </div>
+
+<div class="cad-card">
+<h3>Cylinder Head</h3>
+<img src="./images/cylinder-head.png" alt="Cylinder Head CAD Model">
+<p>Mounted above the engine block and contains the combustion chamber and valve components.</p>
+<a class="download-link" href="./cad-files/Part%2010_Engine_Cylinder%20head%20New.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Front Cover</h3>
+<img src="./images/front-cover.png" alt="Engine Front Cover CAD Model">
+<p>Covers and protects the front timing components of the engine.</p>
+<a class="download-link" href="./cad-files/Part_18_Engine%20Front%20Cover.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Oil Pan</h3>
+<img src="./images/oil-pan.png" alt="Oil Pan CAD Model">
+<p>Stores engine oil for the lubrication system.</p>
+<a class="download-link" href="./cad-files/Part_19_oil_pan.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Engine Valve Cover</h3>
+<p>Covers the upper valve train components.</p>
+<a class="download-link" href="./cad-files/Part_21_Engine%20valve%20cover.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Hex Screw</h3>
+<img src="./images/hex-screw.png" alt="Hex Screw CAD Model">
+<p>Fastener modeled according to ISO 8676 specifications.</p>
+<a class="download-link" href="./cad-files/Hex%20Screw%20grade%20AB%20ISO%208676.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- PISTON SYSTEM -->
+<h2>2. Piston System</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Piston</h3>
+<img src="./images/piston.png" alt="Piston CAD Model">
+<p>Moves inside the cylinder and transfers combustion force to the connecting rod.</p>
+<a class="download-link" href="./cad-files/Part1_piston.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Drawing Model</h3>
+<p>Additional piston part file.</p>
+<a class="download-link" href="./cad-files/Part1_piston_dwg1.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Pin</h3>
+<img src="./images/piston-pin.png" alt="Piston Pin CAD Model">
+<p>Connects the piston to the connecting rod.</p>
+<a class="download-link" href="./cad-files/Part3_Piston%20pin.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Head</h3>
+<img src="./images/piston-head.png" alt="Piston Head CAD Model">
+<p>Forms the upper surface of the piston.</p>
+<a class="download-link" href="./cad-files/Part4_Piston%20Head.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Rod Cap</h3>
+<img src="./images/piston-rod-cap.png" alt="Piston Rod Cap CAD Model">
+<p>Separate cap component included in the piston-related CAD files.</p>
+<a class="download-link" href="./cad-files/Part_2Piston%20RoadCap.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Subassembly 1</h3>
+<p>Piston subassembly model.</p>
+<a class="download-link" href="./cad-files/Piston%20subassembly%20prt1%20new.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Piston Subassembly 2</h3>
+<p>Second piston subassembly model.</p>
+<a class="download-link" href="./cad-files/Piston%20subassembly%202.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- CRANKSHAFT -->
+<h2>3. Crankshaft System</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Crankshaft</h3>
+<img src="./images/crankshaft.png" alt="Crankshaft CAD Model">
+<p>Converts the reciprocating motion of the pistons into rotational motion.</p>
+<a class="download-link" href="./cad-files/Part5_crankshaft%20new.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Engine Bushings</h3>
+<p>Bushing components included in the engine CAD model.</p>
+<a class="download-link" href="./cad-files/Part_23_EngineC_Bushings.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Belt Wheel</h3>
+<p>Rotating belt-drive component.</p>
+<a class="download-link" href="./cad-files/Part_16_Belt%20wheel_2.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Belt Wheeler</h3>
+<p>Additional belt-drive component model.</p>
+<a class="download-link" href="./cad-files/Part_16_Belt%20Wheeler.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- VALVE TRAIN -->
+<h2>4. Valve Train</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Camshaft</h3>
+<img src="./images/camshaft-1.png" alt="Camshaft CAD Model">
+<p>Controls the opening and closing of the engine valves.</p>
+<a class="download-link" href="./cad-files/Part13_Cam%20Shaft.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Camshaft Bushings</h3>
+<img src="./images/camshaft-bushings.png" alt="Camshaft Bushings CAD Model">
+<p>Support the camshaft during rotation.</p>
+<a class="download-link" href="./cad-files/Part24_ENgine%20Cam%20Shaft%20Bushings.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Arm</h3>
+<img src="./images/rocker-arm.png" alt="Rocker Arm CAD Model">
+<p>Transfers camshaft movement to the engine valves.</p>
+<a class="download-link" href="./cad-files/Part_7Rocker%20arm.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Arm Roller</h3>
+<img src="./images/rocker-arm-roller.png" alt="Rocker Arm Roller CAD Model">
+<p>Roller component used in the rocker arm mechanism.</p>
+<a class="download-link" href="./cad-files/Part8_Rocker%20Arm%20Roll.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Arm Pin 1</h3>
+<img src="./images/rocker-arm-pins.png" alt="Rocker Arm Pin CAD Model">
+<p>First rocker arm pin model.</p>
+<a class="download-link" href="./cad-files/Part9_Rocker%20Arm%20Pin_1.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Arm Pin 2</h3>
+<p>Second rocker arm pin model.</p>
+<a class="download-link" href="./cad-files/Part9_Rocker%20Arm%20pin_2.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Engine Valve</h3>
+<img src="./images/engine-valve.png" alt="Engine Valve CAD Model">
+<p>Controls the flow of gases into and out of the combustion chamber.</p>
+<a class="download-link" href="./cad-files/Part_14_Engine%20Valve.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Spring</h3>
+<img src="./images/valve-spring.png" alt="Rocker Spring CAD Model">
+<p>Spring component in the valve train system.</p>
+<a class="download-link" href="./cad-files/Part_15_Rocker%20Spring.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Engine Retainer</h3>
+<p>Retainer component included in the engine model.</p>
+<a class="download-link" href="./cad-files/Part_22_Engine_retainer.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- INTAKE SYSTEM -->
+<h2>5. Intake System</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Engine Air Filter</h3>
+<img src="./images/engine-air-filter.png" alt="Engine Air Filter CAD Model">
+<p>Filters incoming air before it enters the engine.</p>
+<a class="download-link" href="./cad-files/Part_12_Engine%20Air%20Filter.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Intake Manifold</h3>
+<img src="./images/intake-manifold.png" alt="Intake Manifold CAD Model">
+<p>Distributes incoming air to the engine cylinders.</p>
+<a class="download-link" href="./cad-files/Part17_Intake%20Manifold.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- EXHAUST SYSTEM -->
+<h2>6. Exhaust System</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Exhaust Manifold – Part 1</h3>
+<img src="./images/exhaust-manifold-1.png" alt="Exhaust Manifold CAD Model">
+<p>First exhaust manifold model.</p>
+<a class="download-link" href="./cad-files/Part_11Engine%20Exhaust%20Manifold%20Part%201.prt" download>Download NX Part (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Exhaust Manifold – Part 2</h3>
+<img src="./images/exhaust-manifold-2.png" alt="Second Exhaust Manifold CAD Model">
+<p>Second exhaust manifold model.</p>
+<a class="download-link" href="./cad-files/Engine%20Exhaust%20Manifold%202.prt" download>Download NX Part (.prt)</a>
+</div>
+
+</div>
+
+
+<!-- ASSEMBLIES -->
+<h2>7. Assemblies</h2>
+
+<div class="cad-grid">
+
+<div class="cad-card">
+<h3>Main Engine Assembly</h3>
+<p>Complete engine assembly model.</p>
+<a class="download-link" href="./cad-files/Assembly%201.prt" download>Download NX Assembly (.prt)</a>
+</div>
+
+<div class="cad-card">
+<h3>Rocker Arm Assembly</h3>
+<p>Assembly model of the rocker arm mechanism.</p>
+<a class="download-link" href="./cad-files/Rocket%20arm%20assembly%20new.prt" download>Download NX Assembly (.prt)</a>
+</div>
+
+</div>
+
+
+<div class="component-navigation">
+    <a href="assembly.html">← Previous: Assembly</a>
+    <a href="../twin-turbo-v6.html">Back to V6 Project →</a>
+</div>
+
+</div>
+</body>
+</html>
+
