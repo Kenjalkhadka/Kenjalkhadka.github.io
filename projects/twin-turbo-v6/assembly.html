@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engine Assemblies | Twin Turbo V6</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #081321;
+            color: #e2e8f0;
+            padding: 30px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #60a5fa;
+            text-decoration: none;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #60a5fa;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .component-card {
+            background: #0a1725;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .component-card h2 {
+            color: #93c5fd;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .component-card p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .component-img {
+            display: block;
+            width: 85%;
+            max-width: 700px;
+            height: auto;
+            margin: 15px auto;
+            border-radius: 8px;
+            object-fit: contain;
+        }
+
+        .component-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+
+        .component-navigation a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            .component-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .component-img {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <a href="../twin-turbo-v6.html" class="back-link">
+            ← Back to V6 Engine
+        </a>
+
+        <h1>Engine Assemblies</h1>
+
+        <p class="intro">
+            This section showcases four assemblies developed in
+            Siemens NX for the Twin Turbo V6 engine project.
+            Each assembly demonstrates how individual components
+            fit and work together within larger mechanical systems.
+            From the complete engine model to smaller piston and
+            valve train assemblies, these models highlight the
+            component integration and CAD assembly process.
+        </p>
+
+        <div class="component-grid">
+
+            <div class="component-card">
+                <h2>Main Engine Assembly</h2>
+
+                <img src="./images/main-engine-assembly.png"
+                     alt="Main Twin Turbo V6 engine assembly"
+                     class="component-img">
+
+                <p>
+                    The main assembly brings together the major
+                    components and systems of the Twin Turbo V6
+                    engine. It provides an overall view of the
+                    engine layout and demonstrates how the
+                    individual parts are integrated into one
+                    complete mechanical model.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Piston Subassembly – Part 1</h2>
+
+                <img src="./images/piston-subassembly-1.png"
+                     alt="Piston subassembly part 1"
+                     class="component-img">
+
+                <p>
+                    This subassembly focuses on the first group
+                    of piston components. It demonstrates how
+                    the individual parts are positioned and
+                    connected to form part of the reciprocating
+                    piston mechanism.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Piston Subassembly – Part 2</h2>
+
+                <img src="./images/piston-subassembly-2.png"
+                     alt="Piston subassembly part 2"
+                     class="component-img">
+
+                <p>
+                    This model presents the second piston
+                    subassembly configuration. It provides
+                    another view of the component arrangement
+                    and helps demonstrate the construction of
+                    the piston system.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Rocker Arm Assembly</h2>
+
+                <img src="./images/rocker-arm-assembly.png"
+                     alt="Rocker arm assembly CAD model"
+                     class="component-img">
+
+                <p>
+                    The rocker arm assembly combines the rocker
+                    arm and its associated components into one
+                    mechanical unit. It demonstrates how the
+                    valve train components are arranged to
+                    transfer motion and operate the engine valves.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="component-navigation">
+            <a href="exhaust-system.html">
+                ← Previous: Exhaust System
+            </a>
+
+            <a href="gallery.html">
+                Next: Gallery →
+            </a>
+        </div>
+
+    </div>
+</body>
+</html>
