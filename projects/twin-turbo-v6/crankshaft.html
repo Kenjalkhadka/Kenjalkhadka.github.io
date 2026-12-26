@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,7 +15,7 @@
         body {
             font-family: Arial, sans-serif;
             background: #081321;
-            color: #e5e7eb;
+            color: #e2e8f0;
             padding: 30px 20px;
         }
 
@@ -25,16 +24,15 @@
             margin: auto;
         }
 
-        .back-link,
-        .next-link {
+        .back-link {
+            display: inline-block;
             color: #60a5fa;
             text-decoration: none;
-            font-weight: 600;
+            margin-bottom: 25px;
         }
 
         h1 {
-            color: #ffffff;
-            margin-top: 30px;
+            color: #60a5fa;
             margin-bottom: 15px;
         }
 
@@ -58,14 +56,14 @@
         }
 
         .component-card h2 {
-            color: #60a5fa;
-            margin-bottom: 15px;
+            color: #93c5fd;
+            font-size: 21px;
+            margin-bottom: 12px;
         }
 
         .component-card p {
             color: #cbd5e1;
-            line-height: 1.6;
-            margin-bottom: 15px;
+            line-height: 1.7;
         }
 
         .component-img {
@@ -78,15 +76,6 @@
             object-fit: contain;
         }
 
-        .function {
-            background: #111f30;
-            padding: 12px;
-            border-left: 3px solid #60a5fa;
-            border-radius: 5px;
-            color: #dbeafe;
-            line-height: 1.6;
-        }
-
         .component-navigation {
             display: flex;
             justify-content: space-between;
@@ -97,121 +86,83 @@
             border-top: 1px solid #334155;
         }
 
+        .component-navigation a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
         @media (max-width: 700px) {
             .component-grid {
                 grid-template-columns: 1fr;
             }
 
-            .component-navigation {
-                flex-direction: column;
-                align-items: flex-start;
+            .component-img {
+                width: 90%;
             }
         }
     </style>
 </head>
 
 <body>
+    <div class="container">
 
-<div class="container">
+        <a href="../twin-turbo-v6.html" class="back-link">
+            ← Back to V6 Engine
+        </a>
 
-    <a href="../twin-turbo-v6.html" class="back-link">
-        ← Back to V6 Engine
-    </a>
+        <h1>Crankshaft System</h1>
 
-    <h1>Crankshaft System</h1>
+        <p class="intro">
+            The crankshaft system converts the reciprocating motion of the
+            pistons into rotational motion. As the pistons move up and down
+            inside the cylinders, the connecting rods transfer their motion
+            to the crankshaft, allowing it to rotate and deliver power to
+            the transmission.
+        </p>
 
-    <p class="intro">
-        The crankshaft is one of the main rotating components
-        inside an internal combustion engine. It converts the
-        reciprocating movement of the pistons into rotational
-        motion. This rotation is then transferred through the
-        drivetrain to help power the vehicle.
-    </p>
+        <div class="component-grid">
 
-    <div class="component-grid">
+            <div class="component-card">
+                <h2>Crankshaft</h2>
+                <img src="./images/crankshaft.png"
+                     alt="Crankshaft CAD model"
+                     class="component-img">
 
-        <!-- Crankshaft -->
-        <div class="component-card">
-            <h2>Crankshaft</h2>
-
-            <img src="./images/crankshaft.png"
-                 alt="CAD model of the V6 engine crankshaft"
-                 class="component-img">
-
-            <p>
-                The crankshaft is positioned inside the lower
-                section of the engine block. Its crankpins connect
-                to the pistons through the connecting rods.
-                As the pistons move up and down, the crankshaft
-                rotates around its main axis.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Converts the pistons' reciprocating motion
-                into rotational motion.
+                <p>
+                    The crankshaft is one of the main rotating components
+                    of the engine. It converts the pistons' reciprocating
+                    motion into rotational motion through its crank pins
+                    and offset journals. This rotation is transferred
+                    through the drivetrain to help power the vehicle.
+                </p>
             </div>
+
+            <div class="component-card">
+                <h2>Crankshaft Bushings</h2>
+                <img src="./images/crankshaft-bushings.png"
+                     alt="Crankshaft bushings CAD model"
+                     class="component-img">
+
+                <p>
+                    Bushings provide a bearing surface between moving
+                    components. They help support rotating or moving
+                    parts, reduce friction, and minimize wear during
+                    engine operation.
+                </p>
+            </div>
+
         </div>
 
-        <!-- Crankshaft Bushings -->
-        <div class="component-card">
-            <h2>Crankshaft Bushings</h2>
+        <div class="component-navigation">
+            <a href="piston-system.html">
+                ← Previous: Piston System
+            </a>
 
-            <img src="./images/crankshaft-bushings.png"
-                 alt="CAD model of engine crankshaft bushings"
-                 class="component-img">
-
-            <p>
-                Bushings are cylindrical supporting components
-                used in mechanical assemblies. Depending on
-                their location and design, they help support
-                shafts and maintain alignment between moving
-                components.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Provide support and help reduce friction
-                between compatible moving surfaces.
-            </div>
-        </div>
-
-        <!-- Camshaft Bushings -->
-        <div class="component-card">
-            <h2>Camshaft Bushings</h2>
-
-            <img src="./images/camshaft-bushings.png"
-                 alt="CAD model of engine camshaft bushings"
-                 class="component-img">
-
-            <p>
-                Camshaft bushings support the camshaft within
-                its housing and help maintain its alignment
-                while it rotates to operate the engine valves.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Support camshaft rotation and help maintain
-                proper positioning.
-            </div>
+            <a href="valve-train.html">
+                Next: Valve Train →
+            </a>
         </div>
 
     </div>
-
-    <div class="component-navigation">
-
-        <a href="piston-system.html" class="back-link">
-            ← Back to Piston System
-        </a>
-
-        <a href="valve-train.html" class="next-link">
-            Next: Valve Train →
-        </a>
-
-    </div>
-
-</div>
-
 </body>
 </html>
