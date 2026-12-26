@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piston System | Twin Turbo V6</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #081321;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        .back-link {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        header {
+            margin: 30px 0 40px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #aebbc9;
+            max-width: 800px;
+        }
+
+        .component-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .component-card {
+            border: 1px solid #cbd5e1;
+            border-radius: 18px;
+            padding: 28px;
+            background: #0a1725;
+        }
+
+        .component-card:hover {
+            border-color: #60a5fa;
+            transform: translateY(-4px);
+            transition: 0.3s ease;
+        }
+
+        .component-card h2 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .component-card p {
+            color: #aebbc9;
+            margin-bottom: 15px;
+        }
+
+        .component-img {
+            display: block;
+            width: 70%;
+            max-width: 700px;
+            height: auto;
+            margin: 15px auto;
+            border-radius: 8px;
+            object-fit: contain;
+        }
+
+        .function {
+            border-left: 3px solid #60a5fa;
+            padding-left: 14px;
+        }
+
+        .component-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+
+        .component-navigation a {
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 700px) {
+            .component-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <a href="../twin-turbo-v6.html" class="back-link">
+        ← Back to V6 Engine
+    </a>
+
+    <header>
+        <h1>Piston System</h1>
+
+        <p>
+            This section explores the main components of the
+            Twin Turbo V6 piston system. It focuses on the
+            piston assembly, its individual parts, and how
+            combustion forces are transferred toward the
+            crankshaft.
+        </p>
+    </header>
+
+    <div class="component-grid">
+
+        <!-- 01 PISTON -->
+        <div class="component-card">
+            <div class="component-image">
+                <img
+                    src="./images/piston.png"
+                    alt="Twin Turbo V6 piston CAD model"
+                    class="component-img"
+                >
+            </div>
+
+            <h2>Piston</h2>
+
+            <p>
+                The piston moves up and down inside the engine
+                cylinder. It receives pressure from combustion
+                and transfers this force through the connecting
+                rod to the crankshaft.
+            </p>
+
+            <p class="function">
+                <strong>Function:</strong>
+                Transfers combustion force into mechanical
+                motion while moving within the cylinder.
+            </p>
+        </div>
+
+        <!-- 02 PISTON HEAD -->
+        <div class="component-card">
+            <div class="component-image">
+                <img
+                    src="./images/piston-head.png"
+                    alt="Twin Turbo V6 piston head CAD model"
+                    class="component-img"
+                >
+            </div>
+
+            <h2>Piston Head</h2>
+
+            <p>
+                The piston head forms the upper surface of
+                the piston assembly. It is exposed to high
+                temperatures and combustion pressure during
+                engine operation.
+            </p>
+
+            <p class="function">
+                <strong>Function:</strong>
+                Forms the piston crown and receives pressure
+                generated during combustion.
+            </p>
+        </div>
+
+        <!-- 03 PISTON PIN -->
+        <div class="component-card">
+            <div class="component-image">
+                <img
+                    src="./images/piston-pin.png"
+                    alt="Twin Turbo V6 piston pin CAD model"
+                    class="component-img"
+                >
+            </div>
+
+            <h2>Piston Pin (Wrist Pin)</h2>
+
+            <p>
+                The piston pin connects the piston to the
+                connecting rod. It allows the connecting rod
+                to pivot as the piston moves through the
+                cylinder.
+            </p>
+
+            <p class="function">
+                <strong>Function:</strong>
+                Transfers force between the piston and
+                connecting rod while allowing rotational
+                movement at the joint.
+            </p>
+        </div>
+
+        <!-- 04 PISTON ROD CAP -->
+        <div class="component-card">
+            <div class="component-image">
+                <img
+                    src="./images/piston-rod-cap.png"
+                    alt="Piston rod cap CAD model"
+                    class="component-img"
+                >
+            </div>
+
+            <h2>Piston Rod Cap</h2>
+
+            <p>
+                The rod cap is a separate component associated
+                with the connecting rod assembly. It helps
+                secure the lower end of the rod around the
+                crankshaft journal.
+            </p>
+
+            <p class="function">
+                <strong>Function:</strong>
+                Completes the connecting rod's big-end
+                assembly and helps retain its connection
+                around the crankshaft journal.
+            </p>
+        </div>
+
+        <!-- 05 PISTON ASSEMBLY -->
+        <div class="component-card">
+            <div class="component-image">
+                <img
+                    src="./images/piston-assembly.png"
+                    alt="Twin Turbo V6 piston assembly CAD model"
+                    class="component-img"
+                >
+            </div>
+
+            <h2>Piston Assembly</h2>
+
+            <p>
+                The piston assembly brings together the
+                individual piston components into one
+                working arrangement. Their interaction
+                supports the transfer of combustion forces
+                through the engine.
+            </p>
+
+            <p class="function">
+                <strong>Function:</strong>
+                Combines the piston components into an
+                assembly that supports reciprocating
+                engine motion.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- PAGE NAVIGATION -->
+    <div class="component-navigation">
+
+        <a href="engine-structure.html" class="back-link">
+            ← Back to Engine Structure
+        </a>
+
+        <a href="crankshaft.html" class="next-link">
+            Next: Crankshaft →
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
