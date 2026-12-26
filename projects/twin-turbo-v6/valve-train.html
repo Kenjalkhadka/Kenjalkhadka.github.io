@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valve Train System | Twin Turbo V6</title>
+    <title>Valve Train | Twin Turbo V6</title>
 
     <style>
         * {
@@ -16,7 +15,7 @@
         body {
             font-family: Arial, sans-serif;
             background: #081321;
-            color: #e5e7eb;
+            color: #e2e8f0;
             padding: 30px 20px;
         }
 
@@ -25,16 +24,15 @@
             margin: auto;
         }
 
-        .back-link,
-        .next-link {
+        .back-link {
+            display: inline-block;
             color: #60a5fa;
             text-decoration: none;
-            font-weight: 600;
+            margin-bottom: 25px;
         }
 
         h1 {
-            color: #ffffff;
-            margin-top: 30px;
+            color: #60a5fa;
             margin-bottom: 15px;
         }
 
@@ -58,14 +56,14 @@
         }
 
         .component-card h2 {
-            color: #60a5fa;
-            margin-bottom: 15px;
+            color: #93c5fd;
+            font-size: 21px;
+            margin-bottom: 12px;
         }
 
         .component-card p {
             color: #cbd5e1;
-            line-height: 1.6;
-            margin-bottom: 15px;
+            line-height: 1.7;
         }
 
         .component-img {
@@ -78,15 +76,6 @@
             object-fit: contain;
         }
 
-        .function {
-            background: #111f30;
-            padding: 12px;
-            border-left: 3px solid #60a5fa;
-            border-radius: 5px;
-            color: #dbeafe;
-            line-height: 1.6;
-        }
-
         .component-navigation {
             display: flex;
             justify-content: space-between;
@@ -97,227 +86,152 @@
             border-top: 1px solid #334155;
         }
 
+        .component-navigation a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
         @media (max-width: 700px) {
             .component-grid {
                 grid-template-columns: 1fr;
             }
 
-            .component-navigation {
-                flex-direction: column;
-                align-items: flex-start;
+            .component-img {
+                width: 90%;
             }
         }
     </style>
 </head>
 
 <body>
+    <div class="container">
 
-<div class="container">
+        <a href="../twin-turbo-v6.html" class="back-link">
+            ← Back to V6 Engine
+        </a>
 
-    <a href="../twin-turbo-v6.html" class="back-link">
-        ← Back to V6 Engine
-    </a>
+        <h1>Valve Train System</h1>
 
-    <h1>Valve Train System</h1>
+        <p class="intro">
+            The valve train controls the opening and closing of the engine's
+            intake and exhaust valves. It regulates the flow of air into
+            the cylinders and exhaust gases out of them. Components such
+            as the camshaft, rocker arms, valves, and springs work together
+            to maintain proper engine timing and operation.
+        </p>
 
-    <p class="intro">
-        The valve train controls the movement of the intake and
-        exhaust valves inside the engine. It regulates when air
-        enters the cylinders and when exhaust gases leave.
-        The camshafts, rocker arms, valves, and springs work
-        together to control the engine's gas exchange process.
-    </p>
+        <div class="component-grid">
 
-    <div class="component-grid">
+            <div class="component-card">
+                <h2>Camshaft</h2>
+                <img src="./images/camshaft-1.png"
+                     alt="Camshaft CAD model"
+                     class="component-img">
 
-        <!-- Camshaft 1 -->
-        <div class="component-card">
-            <h2>Camshaft 1</h2>
-
-            <img src="./images/camshaft-1.png"
-                 alt="CAD model of the first engine camshaft"
-                 class="component-img">
-
-            <p>
-                The camshaft is a rotating shaft with specially
-                shaped lobes that control valve movement.
-                As it rotates, the lobes operate the valve
-                mechanism according to the engine's timing.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Controls the timing and movement of the
-                engine valves.
+                <p>
+                    The camshaft controls the timing of the engine valves.
+                    Its specially shaped lobes push against the valve
+                    train components to open the intake and exhaust valves
+                    at the correct points in the engine cycle.
+                </p>
             </div>
+
+            <div class="component-card">
+                <h2>Camshaft Bushings</h2>
+                <img src="./images/camshaft-bushings.png"
+                     alt="Camshaft bushings CAD model"
+                     class="component-img">
+
+                <p>
+                    Camshaft bushings support the camshaft as it rotates
+                    inside the engine. They help maintain proper alignment,
+                    reduce friction, and limit wear between the rotating
+                    camshaft and the engine structure.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Rocker Arm</h2>
+                <img src="./images/rocker-arm.png"
+                     alt="Rocker arm CAD model"
+                     class="component-img">
+
+                <p>
+                    The rocker arm transfers motion from the camshaft
+                    mechanism to the engine valve. It pivots to push the
+                    valve open, helping control the timing of air intake
+                    and exhaust gas release.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Rocker Arm Roller</h2>
+                <img src="./images/rocker-arm-roller.png"
+                     alt="Rocker arm roller CAD model"
+                     class="component-img">
+
+                <p>
+                    The rocker arm roller provides a rolling contact
+                    surface between the rocker arm and its contact point.
+                    It helps reduce friction and wear during repeated
+                    valve operation.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Rocker Arm Pins</h2>
+                <img src="./images/rocker-arm-pins.png"
+                     alt="Rocker arm pins CAD model"
+                     class="component-img">
+
+                <p>
+                    Rocker arm pins act as pivot or mounting points for
+                    the rocker arm assembly. They allow the rocker arm
+                    to move through its required range while maintaining
+                    its position.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Engine Valve</h2>
+                <img src="./images/engine-valve.png"
+                     alt="Engine valve CAD model"
+                     class="component-img">
+
+                <p>
+                    Engine valves regulate the flow of gases into and
+                    out of the combustion chamber. Intake valves allow
+                    the air-fuel charge to enter, while exhaust valves
+                    allow combustion gases to leave the cylinder.
+                </p>
+            </div>
+
+            <div class="component-card">
+                <h2>Valve Spring</h2>
+                <img src="./images/valve-spring.png"
+                     alt="Valve spring CAD model"
+                     class="component-img">
+
+                <p>
+                    The valve spring returns the valve to its closed
+                    position after it has been opened. It maintains
+                    contact between the valve train components and
+                    helps ensure reliable valve operation.
+                </p>
+            </div>
+
         </div>
 
-        <!-- Camshaft 2 -->
-        <div class="component-card">
-            <h2>Camshaft 2</h2>
+        <div class="component-navigation">
+            <a href="crankshaft.html">
+                ← Previous: Crankshaft
+            </a>
 
-            <img src="./images/camshaft-2.png"
-                 alt="CAD model of the second engine camshaft"
-                 class="component-img">
-
-            <p>
-                This is the second camshaft model in the
-                project. It has different dimensions from
-                the first camshaft and represents a separate
-                CAD component.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Provides another camshaft configuration
-                within the engine's valve train design.
-            </div>
-        </div>
-
-        <!-- Rocker Arm -->
-        <div class="component-card">
-            <h2>Rocker Arm</h2>
-
-            <img src="./images/rocker-arm.png"
-                 alt="CAD model of the engine rocker arm"
-                 class="component-img">
-
-            <p>
-                The rocker arm transfers movement from the
-                camshaft mechanism to the engine valve.
-                It pivots around its support to help open
-                and close the valve.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Transfers motion to the valve and helps
-                control its opening and closing.
-            </div>
-        </div>
-
-        <!-- Rocker Arm Roller -->
-        <div class="component-card">
-            <h2>Rocker Arm Roller</h2>
-
-            <img src="./images/rocker-arm-roller.png"
-                 alt="CAD model of the rocker arm roller"
-                 class="component-img">
-
-            <p>
-                The rocker arm roller is a small rotating
-                component used in certain rocker arm designs.
-                It contacts the camshaft or another moving
-                surface to help reduce sliding friction.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Provides rolling contact and helps reduce
-                friction in the valve actuation mechanism.
-            </div>
-        </div>
-
-        <!-- Rocker Arm Pins -->
-        <div class="component-card">
-            <h2>Rocker Arm Pins</h2>
-
-            <img src="./images/rocker-arm-pins.png"
-                 alt="CAD models of rocker arm pins"
-                 class="component-img">
-
-            <p>
-                The rocker arm pins act as supporting or
-                pivot components within the rocker arm
-                mechanism. They help keep the moving parts
-                properly positioned.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Support the rocker arm mechanism and provide
-                the required pivot or connection points.
-            </div>
-        </div>
-
-        <!-- Engine Valve -->
-        <div class="component-card">
-            <h2>Engine Valve</h2>
-
-            <img src="./images/engine-valve.png"
-                 alt="CAD model of an engine valve"
-                 class="component-img">
-
-            <p>
-                The engine valve opens and closes the passages
-                that allow fresh air or air-fuel mixture into
-                the cylinder and exhaust gases out of it.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Controls the intake and exhaust gas flow
-                inside the engine.
-            </div>
-        </div>
-
-        <!-- Valve Spring -->
-        <div class="component-card">
-            <h2>Valve Spring</h2>
-
-            <img src="./images/valve-spring.png"
-                 alt="CAD model of the engine valve spring"
-                 class="component-img">
-
-            <p>
-                The valve spring applies force to return the
-                valve toward its closed position after it
-                has been opened by the valve mechanism.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Helps close the valve and maintain contact
-                within the valve train mechanism.
-            </div>
-        </div>
-
-        <!-- Camshaft Bushings -->
-        <div class="component-card">
-            <h2>Camshaft Bushings</h2>
-
-            <img src="./images/camshaft-bushings.png"
-                 alt="CAD model of camshaft bushings"
-                 class="component-img">
-
-            <p>
-                Camshaft bushings support the camshaft
-                within its housing. They help maintain
-                alignment while allowing the shaft to rotate.
-            </p>
-
-            <div class="function">
-                <strong>Function:</strong>
-                Support camshaft rotation and help maintain
-                its proper position.
-            </div>
+            <a href="intake-system.html">
+                Next: Intake System →
+            </a>
         </div>
 
     </div>
-
-    <div class="component-navigation">
-
-        <a href="crankshaft.html" class="back-link">
-            ← Back to Crankshaft
-        </a>
-
-        <a href="intake-system.html" class="next-link">
-            Next: Intake System →
-        </a>
-
-    </div>
-
-</div>
-
 </body>
 </html>
