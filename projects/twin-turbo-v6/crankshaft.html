@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,25 +46,19 @@
         .component-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
+            gap: 20px;
         }
 
         .component-card {
             background: #0a1725;
-            border: 1px solid #1e293b;
+            border: 1px solid #26384d;
             border-radius: 12px;
             padding: 22px;
         }
 
         .component-card h2 {
-            color: #93c5fd;
-            font-size: 21px;
-            margin-bottom: 12px;
-        }
-
-        .component-card p {
-            color: #cbd5e1;
-            line-height: 1.7;
+            color: #60a5fa;
+            margin-bottom: 15px;
         }
 
         .component-img {
@@ -74,6 +69,20 @@
             margin: 15px auto;
             border-radius: 8px;
             object-fit: contain;
+        }
+
+        .component-card p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .function {
+            margin-top: 15px;
+            padding: 15px;
+            background: #152235;
+            border-left: 4px solid #60a5fa;
+            border-radius: 6px;
+            line-height: 1.6;
         }
 
         .component-navigation {
@@ -96,73 +105,127 @@
                 grid-template-columns: 1fr;
             }
 
-            .component-img {
-                width: 90%;
+            .component-navigation {
+                flex-direction: column;
+                align-items: flex-start;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
+<div class="container">
 
-        <a href="../twin-turbo-v6.html" class="back-link">
-            ← Back to V6 Engine
-        </a>
+    <a href="../twin-turbo-v6.html" class="back-link">
+        ← Back to V6 Engine
+    </a>
 
-        <h1>Crankshaft System</h1>
+    <h1>Crankshaft System</h1>
 
-        <p class="intro">
-            The crankshaft system converts the reciprocating motion of the
-            pistons into rotational motion. As the pistons move up and down
-            inside the cylinders, the connecting rods transfer their motion
-            to the crankshaft, allowing it to rotate and deliver power to
-            the transmission.
-        </p>
+    <p class="intro">
+        The crankshaft system converts the reciprocating motion of
+        the pistons into rotational motion. It also includes
+        supporting and belt-drive components that contribute to
+        the engine's operation.
+    </p>
 
-        <div class="component-grid">
+    <div class="component-grid">
 
-            <div class="component-card">
-                <h2>Crankshaft</h2>
-                <img src="./crankshaft.png"
-                     alt="Crankshaft CAD model"
-                     class="component-img">
+        <!-- Crankshaft -->
+        <div class="component-card">
+            <h2>Crankshaft</h2>
 
-                <p>
-                    The crankshaft is one of the main rotating components
-                    of the engine. It converts the pistons' reciprocating
-                    motion into rotational motion through its crank pins
-                    and offset journals. This rotation is transferred
-                    through the drivetrain to help power the vehicle.
-                </p>
+            <img src="./crankshaft.png"
+                 alt="Crankshaft CAD Model"
+                 class="component-img">
+
+            <p>
+                The crankshaft is connected to the pistons through
+                the connecting rods. It converts the pistons'
+                up-and-down movement into rotational motion.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Transfers mechanical power from the pistons
+                through rotational motion.
             </div>
-
-            <div class="component-card">
-                <h2>Crankshaft Bushings</h2>
-                <img src="./crankshaft-bushings.png"
-                     alt="Crankshaft bushings CAD model"
-                     class="component-img">
-
-                <p>
-                    Bushings provide a bearing surface between moving
-                    components. They help support rotating or moving
-                    parts, reduce friction, and minimize wear during
-                    engine operation.
-                </p>
-            </div>
-
         </div>
 
-        <div class="component-navigation">
-            <a href="piston-system.html">
-                ← Previous: Piston System
-            </a>
+        <!-- Engine Bushings -->
+        <div class="component-card">
+            <h2>Engine Bushings</h2>
 
-            <a href="valve-train.html">
-                Next: Valve Train →
-            </a>
+            <img src="./engine-bushings.png"
+                 alt="Engine Bushings CAD Model"
+                 class="component-img">
+
+            <p>
+                The engine bushings provide support for rotating
+                components and help reduce friction between
+                moving surfaces.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Support rotating components and help reduce
+                friction and wear.
+            </div>
+        </div>
+
+        <!-- Belt Wheel -->
+        <div class="component-card">
+            <h2>Belt Wheel</h2>
+
+            <img src="./belt-wheel.png"
+                 alt="Belt Wheel CAD Model"
+                 class="component-img">
+
+            <p>
+                The belt wheel is part of the engine's belt-drive
+                system. It rotates with the engine and helps
+                transfer mechanical power through the belt.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Transfers rotational motion to belt-driven
+                engine accessories.
+            </div>
+        </div>
+
+        <!-- Belt Wheeler -->
+        <div class="component-card">
+            <h2>Belt Wheeler</h2>
+
+            <img src="./belt-wheeler.png"
+                 alt="Belt Wheeler CAD Model"
+                 class="component-img">
+
+            <p>
+                This is an additional belt-drive component
+                included in the CAD model of the engine.
+            </p>
+
+            <div class="function">
+                <strong>Function:</strong>
+                Forms part of the belt-drive arrangement
+                in the engine.
+            </div>
         </div>
 
     </div>
+
+    <div class="component-navigation">
+        <a href="piston-system.html">
+            ← Previous: Piston System
+        </a>
+
+        <a href="valve-train.html">
+            Next: Valve Train →
+        </a>
+    </div>
+
+</div>
 </body>
 </html>
